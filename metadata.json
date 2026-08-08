@@ -1,0 +1,6 @@
+{
+  "name": "SGA AI FDE Workbench",
+  "description": "Production-quality desktop-first workbench with real-time orchestration canvas, offline data storage, and context inspector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
